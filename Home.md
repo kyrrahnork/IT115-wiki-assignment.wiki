@@ -4,3 +4,4 @@ dfoml;zfgnmlzl;zfgnml
 ldfl;adfhadfhhn
 iladfa
 
+[TOC](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/Table-Of-Contents)
