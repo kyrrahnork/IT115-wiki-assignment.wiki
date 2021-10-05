@@ -4,7 +4,6 @@
 1. Author 2 contact info links to LinkedIn & Github
 1. Author 3 contact info links to LinkedIn & Github
 1. Author 4 contact info links to LinkedIn & Github
-1. Author 5 contact info links to LinkedIn & Github
 
 [Table of Contents](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/Table-Of-Contents)
 
