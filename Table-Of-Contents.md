@@ -1,3 +1,6 @@
 # Table of Contents
-[Home Page](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki)
-[Page 1 Title Goes Here](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/page-1)
+1. [Home Page](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki)
+1. [Page 1 Title Goes Here](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/page-1) - By Author's Name
+1. [Page 2 Title Goes Here](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/page-2) - By Author's Name
+1. [Page 3 Title Goes Here](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/page-3) - By Author's Name
+1. [Page 4 Title Goes Here](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/page-4) - By Author's Name
