@@ -8,4 +8,5 @@ Summary goes here
 
 
 Jade:
-![odin](C:\Users\kyrrah\Pictures\splash.jpg)
+
+![odin](https://github.com/kyrrahnork/IT115-wiki-assignment/blob/main/splash.jpg)
