@@ -7,7 +7,7 @@
 ## page 2 subject
 * resource 3 link
 * resource 4 link
-* resource 5 link
+* [Google](https://google.com)
 
 [Table of Contents](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/Table-Of-Contents)
 
