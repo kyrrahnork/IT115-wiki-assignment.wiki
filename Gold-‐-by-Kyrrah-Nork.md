@@ -1,4 +1,4 @@
-# Topic title
+# Why is gold so valuable
 
 content goes here
 
