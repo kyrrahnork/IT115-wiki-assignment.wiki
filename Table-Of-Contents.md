@@ -4,5 +4,6 @@
 1. [Page 2 Title Goes Here](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/page-2) - By: Author's Name
 1. [Page 3 Title Goes Here](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/page-3) - By: Author's Name
 1. [Page 4 Title Goes Here](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/page-4) - By: Author's Name
+1. [Winter 24 page](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/Winter-24-page) - By: Kyrrah
 1. [Contact Information](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/Contact-Information)
 1. [References & Resources](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/references-&-resources)
