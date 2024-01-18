@@ -5,7 +5,7 @@ Summary goes here
 [Table of Contents](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/Table-Of-Contents)
 
 [Contact Us](https://github.com/kyrrahnork/IT115-wiki-assignment/wiki/Contact-Information)
-
+[Google](https://google.com)
 
 _
 
